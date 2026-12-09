@@ -1,0 +1,6 @@
+{
+  "name": "Safe Privy",
+  "description": "An evidence-led, privacy-first mobile privacy assistant that inspects installed apps locally and generates plain-language AI privacy reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

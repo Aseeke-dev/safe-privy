@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Safe Privy</string>
+    <string name="privacy_notice_banner">All inspection runs locally on-device. Encrypted traffic contents cannot be viewed.</string>
+    <string name="action_investigate_apps">Investigate Installed Apps</string>
+    <string name="action_load_demo_audit">Load Demo Audit</string>
+    <string name="action_delete_all_reports">Delete All Local Reports</string>
+    <string name="nav_home">Dashboard</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_settings">Settings</string>
+</resources>
